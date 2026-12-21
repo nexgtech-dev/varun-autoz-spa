@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'" />
+  <meta name="description" content="Varun Autoz Spa vehicle-condition workbench: choose Interior, Exterior or Paint assessment and preview a local sample summary. No quote, location or collection promise." />
+  <title>Varun Autoz Spa · Vehicle-condition workbench (Private preview)</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="media.css?v=4" />
+<script defer src="review-tools.js"></script>
+</head>
+<body>
+  <a class="skip" href="#workbench">Skip to the condition workbench</a>
+  <div class="preview-rail">Private owner preview · local sample only · not a quote</div>
+
+  <header class="mast">
+    <div class="wrap mast-row">
+      <a class="brand" href="#top">Varun <span>Autoz Spa</span></a>
+      <p class="bay-tag">Detailing bay · Bhopal</p>
+    </div>
+  </header>
+
+  <main id="top" class="media-site night">
+<section class="media-opening" aria-labelledby="media-title"><figure class="media-photo media-cover"><img data-asset-source="illustrative" src="assets/35149470.webp" alt="Detailing polisher applied to vehicle finish" decoding="async" fetchpriority=high><figcaption>Illustrative photo · detailing reference (official workshop photo below)</figcaption></figure><div class="media-copy"><p class="media-area">Kolar Road · Bhopal</p><h1 id="media-title">Care for every surface.</h1><p class="media-intro">From daily-use interiors to paint that needs a closer look, start with the part of your car you want us to assess.</p><a class="media-cta" href="#workbench">Tell us about your car<span aria-hidden="true">↘</span></a></div></section><section class="media-guide" aria-labelledby="media-guide-title"><h2 id="media-guide-title">Interior, exterior and paint</h2><div class="media-options"><article><h3>Interior</h3><p>Describe the cabin condition and areas you want cleaned.</p></article><article><h3>Exterior</h3><p>Point out exterior buildup and the surfaces you want assessed.</p></article><article><h3>Paint</h3><p>Mark the panels with scratches, dullness or other concerns.</p></article></div></section><section class="media-guide gallery-section" aria-labelledby="gallery-title"><h2 id="gallery-title">Detailing inspiration</h2><div class="gallery-controls" aria-label="Photo gallery controls" hidden><button type="button" data-slider-prev>Previous</button><button type="button" data-slider-next>Next</button><button type="button" data-slider-pause aria-pressed="true">Play slideshow</button></div><div class="media-gallery" data-slider aria-label="Illustrative gallery" tabindex="0"><figure class="media-photo "><img data-asset-source="illustrative" src="assets/37809558.webp" alt="Polishing work on a red car panel" decoding="async" loading=lazy><figcaption>Illustrative photo · not this business’s work or premises</figcaption></figure><figure class="media-photo"><img data-asset-source="official" src="assets/varun_shop_2.webp" alt="Varun Autoz Spa workshop entrance and vacuum bay" decoding="async" loading="lazy"><figcaption>Official studio photo · curated from Google Maps</figcaption></figure><figure class="media-photo"><img data-asset-source="illustrative" src="assets/20051466.webp" alt="Hand-cleaning the exterior of a vehicle" decoding="async" loading="lazy"><figcaption>Illustrative photo · not this business’s work or premises</figcaption></figure></div></section>
+    <section class="workbench" id="workbench" aria-labelledby="wb-title">
+      <div class="wrap wb-grid">
+        <div class="wb-intro">
+          <p class="kicker">Vehicle-condition workbench</p>
+          <h2 id="wb-title">Start with the <em>condition.</em></h2>
+          <p class="lede">Pick the assessment, mark what you are seeing, and preview a local summary. Nothing here is a price.</p>
+          <div class="wb-meta">
+            <span><i aria-hidden="true"></i> Interior</span>
+            <span><i aria-hidden="true"></i> Exterior</span>
+            <span><i aria-hidden="true"></i> Paint</span>
+          </div>
+        </div>
+
+        <div class="bay">
+          <div class="bay-head">
+            <span class="bay-id">BAY 01</span>
+            <span class="bay-status"><i aria-hidden="true"></i> Local sample</span>
+          </div>
+
+          <form id="condition-form" novalidate>
+            <fieldset class="mode-field">
+              <legend>Assessment</legend>
+              <div class="mode-tabs">
+                <input type="radio" id="mode-interior" name="mode" value="Interior" />
+                <label for="mode-interior">Interior</label>
+
+                <input type="radio" id="mode-exterior" name="mode" value="Exterior" checked />
+                <label for="mode-exterior">Exterior</label>
+
+                <input type="radio" id="mode-paint" name="mode" value="Paint" />
+                <label for="mode-paint">Paint</label>
+              </div>
+            </fieldset>
+
+            <div class="car-stage">
+              <svg class="car" viewBox="0 0 340 150" role="img" aria-label="Side-view vehicle diagram that highlights the panels you select">
+                <!-- Ground line -->
+                <path class="ground" d="M18 134h304" />
+                <path class="tick" d="M36 140h10M294 140h10" />
+
+                <!-- Clean outer vehicle silhouette (front on left, rear on right) -->
+                <path class="ghost" d="M26 116 L26 98 C26 91 31 87 38 85 L96 76 L134 45 C140 40 148 38 158 38 L244 38 C258 38 268 43 278 54 L298 76 C308 79 314 85 314 95 L314 116 L274 116 A22 22 0 0 0 230 116 L112 116 A22 22 0 0 0 68 116 Z" />
+
+                <!-- Side windows -->
+                <path class="glass" d="M106 75 L138 48 C142 45 147 44 154 44 L178 44 L178 75 Z" />
+                <path class="glass" d="M184 44 L228 44 L228 75 L184 75 Z" />
+                <path class="glass" d="M234 44 L245 44 C255 44 263 48 270 55 L284 75 L234 75 Z" />
+
+                <!-- Selectable exterior panels (exact aligned silhouette) -->
+                <path class="panel" data-panel="Front bumper" d="M26 95 L42 93 L42 116 L26 116 Z" />
+                <path class="panel" data-panel="Bonnet" d="M38 85 L96 76 L104 82 L42 92 Z" />
+                <path class="panel" data-panel="Front fender" d="M42 92 L104 82 L122 82 L122 116 L112 116 A22 22 0 0 0 68 116 L42 116 Z" />
+                <path class="panel" data-panel="Roof" d="M134 45 C140 40 148 38 158 38 L244 38 C256 38 264 41 271 46 L134 46 Z" />
+                <path class="panel" data-panel="Left front door" d="M122 76 L179 76 L179 116 L122 116 Z" />
+                <path class="panel" data-panel="Left rear door" d="M182 76 L231 76 L231 116 L182 116 Z" />
+                <path class="panel" data-panel="Rear fender" d="M231 82 L286 82 L298 92 L298 116 L274 116 A22 22 0 0 0 231 116 Z" />
+                <path class="panel" data-panel="Rear quarter" d="M234 44 L245 44 C255 44 263 48 270 55 L286 82 L231 82 L231 76 L234 75 Z" />
+                <path class="panel" data-panel="Boot" d="M286 76 L298 76 C306 78 312 83 314 92 L298 92 Z" />
+                <path class="panel" data-panel="Rear bumper" d="M298 92 L314 92 L314 116 L298 116 Z" />
+
+                <!-- Interior highlights (shown only when Interior mode areas selected) -->
+                <path class="cabin-seat" data-panel="Dashboard" d="M108 66 L124 66 L124 75 L108 75 Z" />
+                <path class="cabin-seat" data-panel="Seats" d="M142 60 L158 60 L158 74 L142 74 Z M194 60 L210 60 L210 74 L194 74 Z" />
+                <path class="cabin-seat" data-panel="Boot space" d="M244 63 L272 63 L278 74 L244 74 Z" />
+
+                <!-- Wheels -->
+                <circle class="wheel" cx="90" cy="116" r="18" />
+                <circle class="wheel-in" cx="90" cy="116" r="8" />
+                <circle class="wheel" cx="252" cy="116" r="18" />
+                <circle class="wheel-in" cx="252" cy="116" r="8" />
+              </svg>
+              <p class="stage-note" data-stage-note>Exterior areas light up on the diagram as you choose them.</p>
+            </div>
+
+            <fieldset class="area-field" data-area-group="Paint" hidden>
+              <legend>Paint panels <span>select any</span></legend>
+              <div class="area-grid">
+                <label><input type="checkbox" name="paintPanel" value="Bonnet" /> Bonnet</label>
+                <label><input type="checkbox" name="paintPanel" value="Roof" /> Roof</label>
+                <label><input type="checkbox" name="paintPanel" value="Left front door" /> Left front door</label>
+                <label><input type="checkbox" name="paintPanel" value="Left rear door" /> Left rear door</label>
+                <label><input type="checkbox" name="paintPanel" value="Rear quarter" /> Rear quarter</label>
+                <label><input type="checkbox" name="paintPanel" value="Boot" /> Boot</label>
+                <label><input type="checkbox" name="paintPanel" value="Front bumper" /> Front bumper</label>
+                <label><input type="checkbox" name="paintPanel" value="Rear bumper" /> Rear bumper</label>
+              </div>
+              <p class="error" id="paint-error" hidden></p>
+            </fieldset>
+
+            <fieldset class="area-field" data-area-group="Exterior">
+              <legend>Exterior areas <span>select any</span></legend>
+              <div class="area-grid">
+                <label><input type="checkbox" name="exteriorArea" value="Body wash" /> Body wash</label>
+                <label><input type="checkbox" name="exteriorArea" value="Wheels" /> Wheels</label>
+                <label><input type="checkbox" name="exteriorArea" value="Glass" /> Glass</label>
+                <label><input type="checkbox" name="exteriorArea" value="Trim" /> Trim</label>
+                <label><input type="checkbox" name="exteriorArea" value="Front fender" /> Front fender</label>
+                <label><input type="checkbox" name="exteriorArea" value="Rear fender" /> Rear fender</label>
+              </div>
+              <p class="error" id="exterior-error" hidden></p>
+            </fieldset>
+
+            <fieldset class="area-field" data-area-group="Interior" hidden>
+              <legend>Interior areas <span>select any</span></legend>
+              <div class="area-grid">
+                <label><input type="checkbox" name="interiorArea" value="Seats" /> Seats</label>
+                <label><input type="checkbox" name="interiorArea" value="Upholstery" /> Upholstery</label>
+                <label><input type="checkbox" name="interiorArea" value="Dashboard" /> Dashboard</label>
+                <label><input type="checkbox" name="interiorArea" value="Boot space" /> Boot space</label>
+                <label><input type="checkbox" name="interiorArea" value="Odour" /> Odour</label>
+                <label><input type="checkbox" name="interiorArea" value="Glass" /> Glass</label>
+              </div>
+              <p class="error" id="interior-error" hidden></p>
+            </fieldset>
+
+            <div class="split-fields">
+              <fieldset class="severity-field">
+                <legend>Condition</legend>
+                <div class="severity">
+                  <input type="radio" id="sev-light" name="severity" value="Light marks" />
+                  <label for="sev-light">Light</label>
+                  <input type="radio" id="sev-noticeable" name="severity" value="Noticeable" />
+                  <label for="sev-noticeable">Noticeable</label>
+                  <input type="radio" id="sev-unsure" name="severity" value="Not sure yet" checked />
+                  <label for="sev-unsure">Not sure</label>
+                </div>
+              </fieldset>
+
+              <div class="mini-field">
+                <label for="visit-date">Preferred date <span>(optional)</span></label>
+                <input id="visit-date" name="visitDate" type="date" aria-describedby="date-error" />
+                <p class="error" id="date-error" hidden></p>
+              </div>
+            </div>
+
+            <div class="mini-field">
+              <label for="vehicle">Vehicle <span>(optional)</span></label>
+              <input id="vehicle" name="vehicle" type="text" maxlength="60" placeholder="e.g. Compact hatchback, 2019" />
+            </div>
+
+            <p class="js-fallback" data-js-fallback>Interactive sample: JavaScript is needed. Without it, nothing is submitted.</p>
+            <button class="btn" type="submit" disabled>Preview sample summary</button>
+            <p class="form-note">Local sample only. Nothing is sent, booked or priced.</p>
+          </form>
+
+          <aside class="summary" aria-live="polite" aria-atomic="true">
+            <div class="summary-head">
+              <h2>Sample summary</h2>
+              <span class="tag">Not a quote</span>
+            </div>
+            <dl class="summary-list">
+              <div><dt>Assessment</dt><dd data-summary="mode">Exterior</dd></div>
+              <div><dt>Areas</dt><dd data-summary="areas" class="is-empty">Nothing marked</dd></div>
+              <div><dt>Condition</dt><dd data-summary="severity">Not sure yet</dd></div>
+              <div><dt>Vehicle</dt><dd data-summary="vehicle" class="is-empty">Not given</dd></div>
+              <div><dt>Preferred date</dt><dd data-summary="date" class="is-empty">Not given</dd></div>
+            </dl>
+            <p class="summary-note" data-summary-note>Choose an assessment and mark the condition to build a sample.</p>
+            <button class="btn-ghost" type="button" data-reset>Reset workbench</button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="notes" aria-labelledby="notes-title">
+      <div class="wrap">
+        <p class="kicker">Bench notes</p>
+        <h2 id="notes-title">What this preview does and does not do</h2>
+        <div class="note-grid">
+          <article>
+            <h3>It organises the condition</h3>
+            <p>You choose Interior, Exterior or Paint, mark areas, and get one readable summary to discuss with the studio.</p>
+          </article>
+          <article>
+            <h3>It does not quote</h3>
+            <p>No price, duration or treatment is estimated. The studio inspects the vehicle before confirming anything.</p>
+          </article>
+          <article>
+            <h3>It does not promise a visit</h3>
+            <p>No visit or handover is arranged here. Current studio details are confirmed with the owner.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  <section class="media-guide enquiry-guide" aria-labelledby="faq-title"><h2 id="faq-title">Before you enquire</h2><article class="guide-answer" data-guide-answer><h3>Where should I start?</h3><p>Choose interior, exterior or paint based on the main concern. If more than one part of the car needs attention, start with the issue you want assessed first and note the rest in the description. That makes it easier to discuss the right scope.</p></article><article class="guide-answer" data-guide-answer><h3>How should I describe the paint?</h3><p>Point out the panel and say what you can see: dullness, scratches, scuffs or another mark. If a mark changes with the light, describe when it is most noticeable. Include any previous touch-up you know about, without guessing how deep the mark is.</p></article><article class="guide-answer" data-guide-answer><h3>What helps with an interior enquiry?</h3><p>List the areas you want looked at, such as seats, floor mats, boot or trim. Mention visible stains, persistent odours or material you are concerned about. A brief description of regular use can be more useful than asking for a generic package.</p></article><article class="guide-answer" data-guide-answer><h3>Will the brief give me a price?</h3><p>The brief only collects the condition details you enter. The amount of work depends on the vehicle, surfaces and what can be assessed in person. Confirm scope, estimated cost and timing with the studio before arranging the work.</p></article><article class="guide-answer" data-guide-answer><h3>What should I check before visiting?</h3><p>Confirm the active studio location and the best time for an assessment with the team. If you have photos, pick one wider view and one close-up in clear light. Keep number plates and personal items out of the photo where possible.</p></article></section><aside class="media-guide preview-assistant" data-chat-widget aria-labelledby="assistant-title"><h2 id="assistant-title">Enquiry guide</h2><p>Choose a question for a local preview answer.</p><button type="button" data-chat-toggle aria-expanded="false" aria-controls="preview-assistant" hidden>Open enquiry guide</button><div id="preview-assistant" data-chat-panel hidden><div class="question-list"><button type="button" data-chat-q="0">Where should I start?</button><button type="button" data-chat-q="1">How should I describe the paint?</button><button type="button" data-chat-q="2">What helps with an interior enquiry?</button><button type="button" data-chat-q="3">Will the brief give me a price?</button><button type="button" data-chat-q="4">What should I check before visiting?</button></div><p data-chat-log aria-live="polite"></p></div></aside><section class="media-guide" aria-labelledby="review-source-title" data-section-kind="REVIEW"><h2 id="review-source-title">Customer reviews</h2><p>Read feedback on the original Justdial listing for Varun Autoz Spa near Jain Tower, Nehru Nagar.</p><p><a href="https://www.justdial.com/Bhopal/Varun-Autoz-Spa-Near-Jain-Tower-Neharu-Nagar-Square/0755PX755-X755-161221100843-E5L3_BZDET/reviews" target="_blank" rel="noopener noreferrer">Read Varun Autoz Spa reviews on Justdial</a></p></section><a class="nexg-fab-contact" data-wa-fab href="tel:+919630296827" style="background:#b8ff3c;color:#0e120d;" aria-label="Call Studio">Call Studio <span aria-hidden="true">↗</span></a></main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>Varun Autoz Spa · Bhopal</p>
+      <p>Private local preview · Not published · Details confirmed with the studio</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
